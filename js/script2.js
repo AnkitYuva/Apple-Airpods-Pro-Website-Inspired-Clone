@@ -14,9 +14,7 @@ const frameCount2 = 131;
 
 // Populating images
 const currentFrame2 = (index) =>
-  `https://www.apple.com/105/media/us/airpods-pro/2019/1299e2f5_9206_4470_b28e_08307a42f19b/anim/sequence/large/02-head-bob-turn/${(
-    index + 1
-  )
+  `./assets/images/02-head-bob-turn/${(index + 1)
     .toString()
     .padStart(4, "0")}.jpg`;
 
